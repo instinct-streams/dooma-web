@@ -1,0 +1,252 @@
+{
+ "adv": [
+  {
+   "title": "Doo und der verlorene Schlüssel",
+   "nodes": [
+    {
+     "t": "Doo findet im Garten eine kleine Holztür. Sie ist zu! Wo ist wohl der Schlüssel? Hinter dem Busch glitzert etwas, und vom Teich hört man ein Quaken.",
+     "c": [
+      [
+       "Zum Busch gehen",
+       1
+      ],
+      [
+       "Zum Teich gehen",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "Beim Busch sitzt ein Igel. Er hat den Schlüssel gefunden! Er gibt ihn Doo, wenn Doo sein Rätsel löst.",
+     "g": "de",
+     "c": [
+      [
+       "Danke sagen und weitergehen",
+       3
+      ]
+     ]
+    },
+    {
+     "t": "Am Teich sitzt ein Frosch. Der Schlüssel liegt auf einem Seerosenblatt! Der Frosch hilft Doo, wenn Doo sein Rätsel löst.",
+     "g": "ma",
+     "c": [
+      [
+       "Danke sagen und weitergehen",
+       3
+      ]
+     ]
+    },
+    {
+     "t": "Zurück an der Holztür. Der Schlüssel passt! Dahinter ist ein kleiner Raum voller Bücher. Ein Buch leuchtet. Soll Doo es öffnen oder erst nach der Lampe suchen?",
+     "c": [
+      [
+       "Das Buch öffnen",
+       4
+      ],
+      [
+       "Die Lampe suchen",
+       5
+      ]
+     ]
+    },
+    {
+     "t": "Im Buch erscheinen bunte Bilder von Tieren, die tanzen. Doo lacht laut. Das war ein Zauberbuch, und es schenkt Doo einen Stern. Ende!",
+     "end": true,
+     "c": []
+    },
+    {
+     "t": "Doo findet eine Lampe. Sie leuchtet warm und zeigt Doo einen geheimen Sternenhimmel an der Decke. Doo darf sich etwas wünschen und wünscht sich viele neue Geschichten. Ende!",
+     "end": true,
+     "c": []
+    }
+   ]
+  },
+  {
+   "title": "Die Schatzinsel",
+   "nodes": [
+    {
+     "t": "Doo steht mit einem kleinen Boot an einer Insel. Am Strand liegt eine alte Karte. Zwei Wege führen in die Insel: ein Pfad durch den Dschungel und ein Weg an den Felsen entlang.",
+     "c": [
+      [
+       "Durch den Dschungel",
+       1
+      ],
+      [
+       "An den Felsen entlang",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "Im Dschungel hängt eine Brücke über einen Bach. Ein Affe sitzt davor und lässt Doo nur vorbei, wenn Doo eine Aufgabe löst.",
+     "g": "ma",
+     "c": [
+      [
+       "Über die Brücke gehen",
+       3
+      ]
+     ]
+    },
+    {
+     "t": "An den Felsen sitzt ein Krebs vor einer kleinen Höhle. Er zeigt Doo den Weg, wenn Doo eine Frage beantwortet.",
+     "g": "su",
+     "c": [
+      [
+       "In die Höhle gehen",
+       3
+      ]
+     ]
+    },
+    {
+     "t": "Doo steht vor einem großen Baum mit einem roten X. Darunter ist die Schatzkiste! Aber sie hat ein Schloss mit einem Rätsel.",
+     "g": "de",
+     "c": [
+      [
+       "Die Kiste öffnen",
+       4
+      ]
+     ]
+    },
+    {
+     "t": "Klick! Die Kiste springt auf. Drin liegen glitzernde Muscheln und eine goldene Münze. Doo teilt alles mit den Tieren der Insel. Ende!",
+     "end": true,
+     "c": []
+    }
+   ]
+  },
+  {
+   "title": "Reise zum Mond",
+   "nodes": [
+    {
+     "t": "Doo baut aus einem Karton eine Rakete. Drei, zwei, eins, los! Die Rakete startet und fliegt zwischen den Sternen. Vor Doo leuchten ein roter Planet und ein heller Mond.",
+     "c": [
+      [
+       "Zum roten Planeten",
+       1
+      ],
+      [
+       "Zum Mond",
+       2
+      ]
+     ]
+    },
+    {
+     "t": "Auf dem roten Planeten wohnt ein kleiner Roboter. Er braucht Hilfe mit einem Rätsel, dann gibt er Doo Treibstoff.",
+     "g": "ma",
+     "c": [
+      [
+       "Weiterfliegen zum Mond",
+       3
+      ]
+     ]
+    },
+    {
+     "t": "Doo landet auf dem Mond. Alles ist leise und staubig. Ein Mondhase hüpft herbei und fragt Doo etwas.",
+     "g": "su",
+     "c": [
+      [
+       "Mit dem Hasen spazieren",
+       3
+      ]
+     ]
+    },
+    {
+     "t": "Am Mondrand sieht Doo die Erde, blau und klein. Der Mondhase zeigt Doo einen Mondkristall, der ein Wort aufschreibt, wenn man es richtig löst.",
+     "g": "de",
+     "c": [
+      [
+       "Den Kristall nehmen",
+       4
+      ]
+     ]
+    },
+    {
+     "t": "Der Kristall leuchtet hell. Doo fliegt mit ihm nach Hause und stellt ihn ans Fenster. Jede Nacht schickt er einen Gruß vom Mond. Ende!",
+     "end": true,
+     "c": []
+    }
+   ]
+  }
+ ],
+ "serial": [
+  {
+   "title": "Folge 1: Die Tür in der Bibliothek",
+   "text": "Doo ging mit seiner Taschenlampe in die große Bibliothek. Es war schon spät. Zwischen zwei Regalen sah Doo eine kleine Tür, nicht größer als ein Buch. Auf der Tür stand: Sternenbibliothek. Doo klopfte leise. Die Tür öffnete sich einen Spalt, und warmes Licht kam heraus. Fortsetzung morgen."
+  },
+  {
+   "title": "Folge 2: Die Bibliothekarin Luna",
+   "text": "Hinter der Tür saß eine kleine Eule mit runder Brille. Sie hieß Luna und war die Bibliothekarin der Sternenbibliothek. Hier wohnen alle Geschichten, die jemals erzählt wurden, sagte Luna. Aber eine Geschichte ist verschwunden. Doo versprach zu helfen. Fortsetzung morgen."
+  },
+  {
+   "title": "Folge 3: Die Spur",
+   "text": "Luna und Doo suchten zwischen den Sternenregalen. Auf dem Boden lagen kleine silberne Federn. Eine Spur! Sie führte an Büchern über Drachen, Meere und Raumschiffe vorbei, bis zu einer dunklen Ecke. Dort raschelte etwas. Fortsetzung morgen."
+  },
+  {
+   "title": "Folge 4: Das Geheimnis",
+   "text": "In der dunklen Ecke saß ein winziger Drache. Er hatte die Geschichte versteckt, weil er nicht lesen konnte und sich schämte. Doo setzte sich zu ihm und sagte: Das kann man lernen, Buchstabe für Buchstabe. Der Drache lächelte zum ersten Mal. Fortsetzung morgen."
+  },
+  {
+   "title": "Folge 5: Die erste Seite",
+   "text": "Doo und Luna übten mit dem Drachen jeden Buchstaben. Am Ende las der kleine Drache die erste Seite der verschwundenen Geschichte ganz allein vor. Alle Bücher in der Sternenbibliothek funkelten vor Freude. Doo bekam einen goldenen Stern und ein Lesezeichen von Luna. Ende der Serie!"
+  }
+ ],
+ "night": [
+  {
+   "title": "Der müde Mond",
+   "text": "Der Mond war müde. Er hatte den ganzen Abend am Himmel geleuchtet. Eine kleine Wolke kam und sagte: Ich decke dich zu. Der Mond schloss die Augen. Die Sterne flüsterten leise gute Nacht. Und auch du darfst jetzt die Augen schließen. Gute Nacht."
+  },
+  {
+   "title": "Doo im Schlaflied-Wald",
+   "text": "Doo ging langsam durch den Wald. Die Bäume rauschten ein leises Lied. Ein Igel rollte sich zusammen. Ein Reh legte sich ins weiche Moos. Eine Eule sagte: Schlaf gut, Doo. Doo gähnte, kuschelte sich in sein Nest und schlief ein. Gute Nacht."
+  },
+  {
+   "title": "Der kleine Stern",
+   "text": "Ein kleiner Stern konnte nicht einschlafen. Er sah hinunter auf die Erde. Dort gingen die Lichter aus, eins nach dem anderen. Die Kinder schliefen in ihren Betten. Da wurde der kleine Stern ganz ruhig, und sein Licht wurde sanft. Er schloss die Augen. Gute Nacht."
+  },
+  {
+   "title": "Das Boot auf dem Traumsee",
+   "text": "Auf einem stillen See schaukelte ein kleines Boot. Es war Nacht, und das Wasser glitzerte. Im Boot lag Doo und hörte die Wellen. Plitsch, platsch, plitsch. Die Wellen sangen leise, und das Boot wiegte Doo in den Schlaf. Gute Nacht."
+  }
+ ],
+ "bau": {
+  "heroes": [
+   [
+    "ein kleiner Fuchs",
+    "Der Fuchs",
+    "er",
+    "seinen"
+   ],
+   [
+    "ein freundlicher Drache",
+    "Der Drache",
+    "er",
+    "seinen"
+   ],
+   [
+    "ein mutiger Roboter",
+    "Der Roboter",
+    "er",
+    "seinen"
+   ],
+   [
+    "eine neugierige Katze",
+    "Die Katze",
+    "sie",
+    "ihren"
+   ]
+  ],
+  "places": [
+   "im dunklen Wald",
+   "am weiten Strand",
+   "auf dem Mond",
+   "in einer alten Burg"
+  ],
+  "things": [
+   "einen funkelnden Schatz",
+   "einen neuen Freund",
+   "ein geheimes Lied",
+   "eine magische Tür"
+  ],
+  "tpl": "Es war einmal %A %P. Eines Tages entdeckte %p etwas Besonderes: %T. Zuerst hatte %p ein wenig Angst. Dann nahm %p %o Mut zusammen und ging näher. Es war wunderbar! %N freute sich sehr und erzählte allen davon. Ende."
+ }
+}
